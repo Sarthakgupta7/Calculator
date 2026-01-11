@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title>Calculator</title>
+  <link rel="icon" 
+  type="image/x-icon" href="https://img.icons8.com/?size=160&id=f9vxXXWueijt&format=png">
+</head>
+<body>
+  <h1>Calculator By Sarthak@7</h1>
+  <div id="calculator">
+    <input type="text" id="display" readonly
+    onclick="
+    if (cvd===''){
+    alert('Kindly Enter problem');
+    }
+    else{
+     r=eval(cvd);
+  }
+     document.querySelector('#display').value=r;">
+    <div class="buttons">
+    <button class="button" onclick="
+    document.querySelector('#display').value=cvd=''; " >AC</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'1';
+     document.querySelector('#display').value=cvd;">1</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'2';
+     document.querySelector('#display').value=cvd;">2</button>
+<br>
+    <button class="button"
+    onclick="
+    cvd=cvd+'+';
+     document.querySelector('#display').value=cvd;">+</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'3';
+     document.querySelector('#display').value=cvd;">3</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'4';
+     document.querySelector('#display').value=cvd;">4</button>
+    <br>
+    <button class="button"
+    onclick="
+    cvd=cvd+'-';
+     document.querySelector('#display').value=cvd;">-</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'5';
+     document.querySelector('#display').value=cvd;">5</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'6';
+     document.querySelector('#display').value=cvd;">6</button>
+    <br>
+    <button class="button"
+    onclick="
+    cvd=cvd+'*';
+     document.querySelector('#display').value=cvd;">*</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'7';
+     document.querySelector('#display').value=cvd;">7</button>
+    <button class="button"
+    onclick="
+    cvd=cvd+'8';
+     document.querySelector('#display').value=cvd;">8</button>
+     <button class="button"
+     onclick="
+     cvd=cvd+'/';
+      document.querySelector('#display').value=cvd;">/</button>
+      <button class="button" onclick="
+      cvd=cvd+'9';
+      document.querySelector('#display').value=cvd;">9</button>
+      <button class="button" onclick="
+      cvd=cvd+'0';
+      document.querySelector('#display').value=cvd;">0</button>
+     <button class="button"
+     onclick="
+     cvd=cvd+'(';
+      document.querySelector('#display').value=cvd;">(</button>
+      <button class="button"
+      onclick="
+      cvd=cvd+')';
+       document.querySelector('#display').value=cvd;">)</button>
+    <br>
+    <br>
+     <button class="button" onclick="
+     cvd = cvd.slice(0, -1);
+     document.querySelector('#display').value = cvd;
+   ">
+   C
+  </button>   
+     <button class="button" onclick="
+     cvd=cvd+'%';
+     document.querySelector('#display').value=cvd;">%</button>
+     <button class="button" onclick="
+     cvd=cvd+'.';
+     document.querySelector('#display').value=cvd;">.</button>
+     <button class="button" onclick="
+     cvd=cvd+'**';
+     document.querySelector('#display').value=cvd;">^</button>
+     <button class="button"
+     onclick="
+    if (cvd===''){
+    alert('Kindly Enter problem');
+    }
+    else{
+     r=eval(cvd);
+  }
+     document.querySelector('#display').value=r;
+  ">=</button>
+  </div>
+  </div>
+  <script>
+    let cvd=''
+    document.querySelector('#display').value=cvd;
+  </script>
+</body>
+</html>
